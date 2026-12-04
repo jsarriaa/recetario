@@ -2,6 +2,35 @@
  "format": "cpl-recetario/1",
  "recipes": [
   {
+   "path": "recipes/fideua-con-sepia-99522b.md",
+   "title": "Fideuá con sepia",
+   "servings": 2,
+   "uid": "recetario-fideua-con-sepia",
+   "author": "jsarriaa",
+   "description": "Fideuá para dos en paellera, con sepia, sofrito de pimiento y cebolla congelados y caldo de pastillas de pescado. Para servir con alioli.",
+   "total_minutes": 50,
+   "tags": [
+    "comida",
+    "fideuá",
+    "paellera",
+    "pescado"
+   ],
+   "ingredients": [
+    "fideo fino",
+    "sepia",
+    "pimiento rojo",
+    "cebolla",
+    "ajo",
+    "tomate concentrado",
+    "pimentón dulce",
+    "pastilla de caldo de pescado",
+    "aceite de girasol",
+    "aceite de oliva virgen extra",
+    "sal",
+    "alioli"
+   ]
+  },
+  {
    "path": "recipes/lentejas-estofadas.md",
    "title": "Lentejas estofadas con verduras",
    "servings": 4,
